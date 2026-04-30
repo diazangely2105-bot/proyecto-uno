@@ -1,0 +1,10 @@
+aula|Lenguaje 1 2605-D1|2025-2026|Jonathan Moly
+est|Jonathan Moly|16|15|12|15|14.5
+est|Julio Solano|18|17|19|20|18.5
+est|Sara Sanchez|1|10|5|1|4.25
+est|Maria Mendoza|20|14|10|16|15
+est|Jose Pereira|5|1|10|8|6
+aula|Lenguaje 2 2605-D2|2025-2026|Pedro Sanchez
+est|Miguel Delgado|10|5|3|10|7
+est|Pedro Sanchez |15|18|17|18.5|17.125
+est|Sarai Hernandez|10|15|14|10|12.25
